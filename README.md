@@ -2,16 +2,7 @@
 
 ###
 
-<p align="left"> I am a scholar of financial markets: my main goal is to comprehend uncertainty, and to create practical tools to do so. </p>
-
-<div align="left">
-  <a href="https://github.com/CalaveraJack/strategy_forge">
-    <img src="https://raw.githubusercontent.com/CalaveraJack/strategy_forge/main/docs/screenshots/strategy_forge.png" width="48%" alt="Strategy Forge" />
-  </a>
-  <a href="https://github.com/CalaveraJack/option_visualizer">
-    <img src="https://raw.githubusercontent.com/CalaveraJack/option_visualizer/main/docs/screenshots/autocall_running.png" width="48%" alt="Option Visualizer" />
-  </a>
-</div>
+<p align="left">I am a scholar of financial markets: my main goal is to comprehend uncertainty, and to create practical tools to do so.</p>
 
 ###
 
@@ -30,11 +21,28 @@
 
 ###
 
-<h3 align="left"><a href="https://github.com/CalaveraJack/strategy_forge">Strategy Forge</a></h3>
-<p align="left">Construct, backtest and compare multi-asset investment strategies across different market regimes.</p>
-
-<h3 align="left"><a href="https://github.com/CalaveraJack/option_visualizer">Option Visualizer</a></h3>
-<p align="left">Construct structured products from elementary contracts and visualise how their payoffs evolve along an underlying price path.</p>
+<table>
+  <tr>
+    <th width="50%"><a href="https://github.com/CalaveraJack/strategy_forge">Strategy Forge</a></th>
+    <th width="50%"><a href="https://github.com/CalaveraJack/option_visualizer">Option Visualizer</a></th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/CalaveraJack/strategy_forge">
+        <img src="https://raw.githubusercontent.com/CalaveraJack/strategy_forge/main/docs/screenshots/strategy_forge.png" width="100%" alt="Strategy Forge" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/CalaveraJack/option_visualizer">
+        <img src="https://raw.githubusercontent.com/CalaveraJack/option_visualizer/main/docs/screenshots/autocall_running.png" width="100%" alt="Option Visualizer" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>Construct, backtest and compare multi-asset investment strategies across different market regimes.</td>
+    <td>Construct structured products from elementary contracts and visualise how their payoffs evolve along an underlying price path.</td>
+  </tr>
+</table>
 
 ###
 
