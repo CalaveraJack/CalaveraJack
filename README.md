@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I love to develop tools for investment research, portfolio management and financial modelling.</p>
+<p align="left"> I am a scholar of financial markets: my main goal is to comprehend uncertainty, and to create practical tools to do so. </p>
 
 ###
 
