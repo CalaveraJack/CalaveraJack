@@ -1,8 +1,8 @@
-<h1 align="left">Hey 👋 Nice of you to visit!</h1>
+<h1 align="left">Aleksandr Molodets</h1>
 
 ###
 
-<p align="left">My name is Aleksandr and I'm a data analyst in finance, exploring derivatives, forecasting and ML!</p>
+<p align="left">I love to develop tools for investment research, portfolio management and financial modelling.</p>
 
 ###
 
@@ -10,7 +10,22 @@
 
 ###
 
-<p align="left">✨ Analysing unanalysable since 2022<br>📚 I'm currently learning how to develop and test quantamental strategies.<br>🎯 Goals: to create a Portfolio Analytics and Backtesting platform with quantamental functionality<br>🎲 Fun fact: I was quite a decent journalist before, however it was much less fun 😊 </p>
+<p align="left">
+💼 Professional background: Credit risk, market risk, derivatives valuation, asset management.<br>
+🎓 M.Sc. Management (Data & Business Analytics), Frankfurt School of Finance & Management.
+</p>
+
+###
+
+<h2 align="left">Projects</h2>
+
+###
+
+<h3 align="left"><a href="https://github.com/CalaveraJack/strategy_forge">Strategy Forge</a></h3>
+<p align="left">Construct, backtest and compare multi-asset investment strategies across different market regimes.</p>
+
+<h3 align="left"><a href="https://github.com/CalaveraJack/option_visualizer">Option Visualizer</a></h3>
+<p align="left">Construct structured products from elementary contracts and visualise how their payoffs evolve along an underlying price path.</p>
 
 ###
 
@@ -19,19 +34,17 @@
 ###
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" height="40" alt="rstudio logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="R" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" height="40" alt="RStudio" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" height="40" alt="salesforce logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
 </div>
 
 ###
