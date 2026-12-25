@@ -4,6 +4,15 @@
 
 <p align="left"> I am a scholar of financial markets: my main goal is to comprehend uncertainty, and to create practical tools to do so. </p>
 
+<div align="left">
+  <a href="https://github.com/CalaveraJack/strategy_forge">
+    <img src="https://raw.githubusercontent.com/CalaveraJack/strategy_forge/main/docs/screenshots/strategy_forge.png" width="48%" alt="Strategy Forge" />
+  </a>
+  <a href="https://github.com/CalaveraJack/option_visualizer">
+    <img src="https://raw.githubusercontent.com/CalaveraJack/option_visualizer/main/docs/screenshots/autocall_running.png" width="48%" alt="Option Visualizer" />
+  </a>
+</div>
+
 ###
 
 <h2 align="left">About me</h2>
