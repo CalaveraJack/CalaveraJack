@@ -1,7 +1,5 @@
 <img src="profile-banner.png" width="100%" alt="Aleksandr Molodets — Quantitative Finance / Portfolio Research" />
 
-<h1 align="left">Aleksandr Molodets</h1>
-
 ###
 
 <p align="left">I am a scholar of financial markets: my main goal is to comprehend uncertainty, and to create practical tools to do so.</p>
