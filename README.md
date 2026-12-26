@@ -1,3 +1,5 @@
+<img src="profile-banner.png" width="100%" alt="Aleksandr Molodets — Quantitative Finance / Portfolio Research" />
+
 <h1 align="left">Aleksandr Molodets</h1>
 
 ###
